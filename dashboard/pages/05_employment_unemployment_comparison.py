@@ -4,7 +4,7 @@ import pandas as pd
 import plotly.express as px
 
 from dashboard.utils.data_loader import (
-    load_employment_unemployment_comparison
+    load_employment_unemployment
 )
 
 
@@ -30,7 +30,7 @@ st.markdown(
 # --------------------------------------------------
 
 try:
-    df = load_employment_unemployment_comparison()
+    df = load_employment_unemployment()
 
 except Exception as error:
     st.error(f"Erreur lors du chargement des données : {error}")
