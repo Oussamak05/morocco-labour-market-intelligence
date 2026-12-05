@@ -111,7 +111,7 @@ Activation sous Windows PowerShell :
 ### 3. Installer les dépendances
 
 ```bash
-python -m pip install streamlit pandas numpy plotly pytest
+python -m pip install -r requirements.txt
 ```
 
 ### 4. Lancer le dashboard
