@@ -24,14 +24,6 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 
-st.set_page_config(
-    page_title="Morocco Labour Market Intelligence",
-    page_icon="🇲🇦",
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
-
-
 # --------------------------------------------------
 # 2. VISUAL IDENTITY
 # --------------------------------------------------
@@ -94,23 +86,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-
-
-# --------------------------------------------------
-# 3. SIDEBAR
-# --------------------------------------------------
-
-st.sidebar.markdown("## Morocco LMI")
-st.sidebar.markdown("**🇲🇦 Maroc — Labour Market Intelligence**")
-st.sidebar.caption("Intelligence du marché du travail")
-
-st.sidebar.markdown("---")
-st.sidebar.markdown("### Navigation")
-st.sidebar.markdown("Sélectionnez une analyse dans le menu.")
-
-st.sidebar.markdown("---")
-st.sidebar.caption("Source principale : Haut-Commissariat au Plan (HCP)")
-st.sidebar.caption("Projet académique — EMSI")
 
 
 # --------------------------------------------------

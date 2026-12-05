@@ -1,0 +1,19 @@
+# Dashboard
+streamlit==1.67.0
+plotly==7.2.0
+
+# Data processing and analysis
+pandas==3.1.1
+numpy==2.5.4
+openpyxl==3.1.5
+
+# Notebook visualizations
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Jupyter environment
+ipykernel==7.4.0
+ipython==9.18.1
+
+# Testing
+pytest==9.2.0
